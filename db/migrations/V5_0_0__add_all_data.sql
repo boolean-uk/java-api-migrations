@@ -39,13 +39,13 @@ VALUES
 
 INSERT INTO Films(title, year, genre, score, director_id, star_id, writer_id)
 VALUES
-('2001: A Space Odyssey', 1968, 'Science Fiction', 10, (SELECT id FROM directors WHERE name = 'Stanley Kubrick'), (SELECT id FROM stars WHERE name = 'Keir Dullea'), (SELECT id FROM writers WHERE name = 'Arthur C Clarke')),
-('Star Wars: A New Hope', 1977, 'Science Fiction', 7, (SELECT id FROM directors WHERE name = 'George Lucas'), (SELECT id FROM stars WHERE name = 'Mark Hamill'), (SELECT id FROM writers WHERE name = 'George Lucas')),
-('To Kill A Mockingbird', 1962, 'Drama', 10, (SELECT id FROM directors WHERE name = 'Robert Mulligan'), (SELECT id FROM stars WHERE name = 'Gregory Peck'), (SELECT id FROM writers WHERE name = 'Harper Lee')),
-('Titanic', 1997, 'Romance', 5, (SELECT id FROM directors WHERE name = 'James Cameron'), (SELECT id FROM stars WHERE name = 'Leonardo DiCaprio'), (SELECT id FROM writers WHERE name = 'James Cameron')),
-('Dr Zhivago', 1965, 'Historical', 8, (SELECT id FROM directors WHERE name = 'David Lean'), (SELECT id FROM stars WHERE name = 'Julie Christie'), (SELECT id FROM writers WHERE name = 'Boris Pasternak')),
-('Voyage to Cythera', 1908, 'Drama', 8, (SELECT id FROM directors WHERE name = 'Anthony Mann'), (SELECT id FROM stars WHERE name = 'Charlton Heston'), (SELECT id FROM writers WHERE name = 'Frederick Frank')),
-('El Cid', 1961, 'Historical', 6, (SELECT id FROM directors WHERE name = 'Theodoros Angelopolous'), (SELECT id FROM stars WHERE name = 'Manos Katrakis'), (SELECT id FROM writers WHERE name = 'Theodoros Angelopolous')),
-('Soldier of Orange', 1977, 'Thriller', 8, (SELECT id FROM directors WHERE name = 'Paul Verhoeven'), (SELECT id FROM stars WHERE name = 'Rutger Hauer'), (SELECT id FROM writers WHERE name = 'Erik Hazelhoff Roelfzema')),
-('Three Colours', 1993, 'Drama', 8, (SELECT id FROM directors WHERE name = 'Krzysztof Kieslowski'), (SELECT id FROM stars WHERE name = 'Juliette Binoche'), (SELECT id FROM writers WHERE name = 'Krzysztof Kieslowski')),
-('Cyrano de Bergerac', 1990, 'Historical', 9, (SELECT id FROM directors WHERE name = 'Jean-Paul Rappeneau'), (SELECT id FROM stars WHERE name = 'Gerard Depardieu'), (SELECT id FROM writers WHERE name = 'Edmond Rostand'));
+('2001: A Space Odyssey', 1968, 'Science Fiction', 10, (SELECT id FROM directors WHERE name = 'Stanley Kubrick' LIMIT 1), (SELECT id FROM stars WHERE name = 'Keir Dullea' LIMIT 1), (SELECT id FROM writers WHERE name = 'Arthur C Clarke' LIMIT 1)),
+('Star Wars: A New Hope', 1977, 'Science Fiction', 7, (SELECT id FROM directors WHERE name = 'George Lucas' LIMIT 1), (SELECT id FROM stars WHERE name = 'Mark Hamill' LIMIT 1), (SELECT id FROM writers WHERE name = 'George Lucas' LIMIT 1)),
+('To Kill A Mockingbird', 1962, 'Drama', 10, (SELECT id FROM directors WHERE name = 'Robert Mulligan' LIMIT 1), (SELECT id FROM stars WHERE name = 'Gregory Peck' LIMIT 1), (SELECT id FROM writers WHERE name = 'Harper Lee' LIMIT 1)),
+('Titanic', 1997, 'Romance', 5, (SELECT id FROM directors WHERE name = 'James Cameron' LIMIT 1), (SELECT id FROM stars WHERE name = 'Leonardo DiCaprio' LIMIT 1), (SELECT id FROM writers WHERE name = 'James Cameron' LIMIT 1)),
+('Dr Zhivago', 1965, 'Historical', 8, (SELECT id FROM directors WHERE name = 'David Lean' LIMIT 1), (SELECT id FROM stars WHERE name = 'Julie Christie' LIMIT 1), (SELECT id FROM writers WHERE name = 'Boris Pasternak' LIMIT 1)),
+('Voyage to Cythera', 1908, 'Drama', 8, (SELECT id FROM directors WHERE name = 'Anthony Mann' LIMIT 1), (SELECT id FROM stars WHERE name = 'Charlton Heston' LIMIT 1), (SELECT id FROM writers WHERE name = 'Frederick Frank' LIMIT 1)),
+('El Cid', 1961, 'Historical', 6, (SELECT id FROM directors WHERE name = 'Theodoros Angelopolous' LIMIT 1), (SELECT id FROM stars WHERE name = 'Manos Katrakis' LIMIT 1), (SELECT id FROM writers WHERE name = 'Theodoros Angelopolous' LIMIT 1)),
+('Soldier of Orange', 1977, 'Thriller', 8, (SELECT id FROM directors WHERE name = 'Paul Verhoeven' LIMIT 1), (SELECT id FROM stars WHERE name = 'Rutger Hauer' LIMIT 1), (SELECT id FROM writers WHERE name = 'Erik Hazelhoff Roelfzema' LIMIT 1)),
+('Three Colours', 1993, 'Drama', 8, (SELECT id FROM directors WHERE name = 'Krzysztof Kieslowski' LIMIT 1), (SELECT id FROM stars WHERE name = 'Juliette Binoche' LIMIT 1), (SELECT id FROM writers WHERE name = 'Krzysztof Kieslowski' LIMIT 1)),
+('Cyrano de Bergerac', 1990, 'Historical', 9, (SELECT id FROM directors WHERE name = 'Jean-Paul Rappeneau' LIMIT 1), (SELECT id FROM stars WHERE name = 'Gerard Depardieu' LIMIT 1), (SELECT id FROM writers WHERE name = 'Edmond Rostand' LIMIT 1));
