@@ -1,0 +1,1 @@
+DROP TABLE Directors, Stars, Writers;
