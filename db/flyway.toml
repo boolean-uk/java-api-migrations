@@ -1,0 +1,9 @@
+[flyway]
+environment = "local"
+locations = ["filesystem:/C:/_elevate/Projects/java-api-migrations/db/migrations"]  # Path to your migration scripts
+
+[environments.local]
+url = "jdbc:postgresql://localhost:5431/test2"  # JDBC URL for localhost PostgreSQL
+user = "admin"
+password = "admin"
+defaultSchema = true
