@@ -1,0 +1,3 @@
+ALTER TABLE Films
+DROP COLUMN Star,
+DROP COLUMN star_dob;
